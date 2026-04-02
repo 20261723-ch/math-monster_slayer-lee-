@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>수학 몬스터 토벌: 심화편</title>
+    <style>
+        :root { --main-bg: #1a1a2e; --card-bg: #16213e; --accent: #e94560; --text: #e9ecef; }
+        body { font-family: 'Pretendard', sans-serif; background: var(--main-bg); color: var(--text); display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        #game-box { width: 450px; background: var(--card-bg); padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 2px solid #0f3460; }
+        .header { display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 0.9rem; color: #aaa; }
+        .hp-container { margin: 20px 0; }
+        #monster-name { font-size: 1.5rem; margin-bottom: 10px; color: var(--accent); }
+        .bar-outer { width: 100%; height: 12px; background: #0f3460; border-radius: 6px; overflow: hidden; }
+        #hp-inner { width: 100%; height: 100%; background: linear-gradient(90deg, #ff4d4d, #e94560); transition: width 0.4s ease; }
+        #question-box { min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; background: rgba(255,255,255,0.05); border-radius: 10px; margin: 20px 0; padding: 15px; }
+        #question-text { font-size: 1.3rem; line-height: 1.6; word-break: keep-all; }
+        .input-group { display: flex; gap: 10px; }
+        input { flex: 1; padding: 12px; border-radius: 8px; border: none; background: #0f3460; color: white; font-size: 1.1rem; text-align: center; }
+        button { padding: 12px 25px; border-radius: 8px; border: none; background: var(--accent); color: white; font-weight: bold; cursor: pointer; transition: 0.2s; }
+        button:hover { transform: scale(1.05); filter: brightness(1.2); }
+        #log { margin-top: 15px; font-size: 0.9rem; min-height: 1.2rem; }
+    </style>
+</head>
+<body>
+
+<div id="game-box">
+    <div class="header">
+        <span>LEVEL: <b id="lv">1</b></span>
+        <span>EXP: <b id="exp">0</b>/100</span>
+        <span>ATK: <b id="atk">15</b></span>
+    </div>
+
+    <div class="hp-container">
+        <div id="monster-name">심연의 슬라임</div>
+        <div class="bar-outer"><div id="hp-inner"></div></div>
